@@ -1,0 +1,430 @@
+{
+  "routes": {
+    "home": {
+      "text": "Home",
+      "href": "/en",
+      "nl": "/"
+    },
+    "services": {
+      "text": "Services",
+      "href": "/en/services",
+      "nl": "/diensten"
+    },
+    "about": {
+      "text": "About us",
+      "href": "/en/about",
+      "nl": "/over-ons"
+    },
+    "quote": {
+      "text": "Quote",
+      "href": "/en/request-a-quote",
+      "en": "/offerte-aanvragen"
+    },
+    "apply": {
+      "text": "Join Us",
+      "href": "/en/apply",
+      "nl": "/solliciteren"
+    },
+    "contact": {
+      "text": "Contact",
+      "href": "#contact"
+    },
+    "privacyPolicy": {
+      "text": "Privacy Policy",
+      "href": "/en/privacy-policy",
+      "nl": "/privacybeleid"
+    },
+    "termsAndConditions": {
+      "text": "Terms and Conditions",
+      "href": "/en/terms-and-conditions",
+      "nl": "/algemene-voorwaarden"
+    },
+    "blog": {
+      "text": "Blog",
+      "href": "/en/blog",
+      "nl": "/blog"
+    }
+  },
+
+  "hero": {
+    "title": "Security Tailored to Your Needs",
+    "description": "With respect, transparency, professionalism, and flair, we ensure an appropriate execution of the requested services.",
+    "leftButton": "Explore Our Services",
+    "rightButton": "Request a Quote"
+  },
+
+  "usps": {
+    "security": {
+      "title": "Security Solutions Tailored to Your Needs",
+      "description": "WPS offers a full range of customizable security services, from on-site guards to cutting-edge surveillance, ensuring protection that fits your unique requirements."
+    },
+    "trust": {
+      "title": "Trusted by Clients, Proven by Results",
+      "description": "With a strong portfolio of successful projects and a commitment to professionalism, WPS has earned the trust of businesses, events, and communities across the region."
+    },
+    "support": {
+      "title": "Support You Can Count On",
+      "description": "Our dedicated team is available around the clock, delivering reliable security solutions backed by experience, vigilance, and cutting-edge technology."
+    }
+  },
+
+  "services": {
+    "overview": {
+      "title": "Our Services",
+      "subtitle": "What we do",
+      "description": "From residential safety to commercial protection, WPS delivers customized security services that ensure your peace of mind.",
+      "button": "See More"
+    }
+  },
+
+  "about": {
+    "overview": {
+      "title": "Security You Can Rely On",
+      "subtitle": "About Us",
+      "description": "With years of experience in the industry, WPS has earned a reputation for excellence, professionalism, and trustworthiness. Our team is dedicated to safeguarding what matters most to you.",
+      "button": "Learn More"
+    },
+    "page": {
+      "headerSubtitle": "Discover WPS",
+      "security": {
+        "subtitle": "WPS",
+        "title": "Security You Can Rely On",
+        "description": "At WPS, we are committed to safeguarding what matters most to you—your people, assets, and property. With over 10 years of experience in the security industry, we have grown into a trusted partner for businesses and individuals alike, providing tailored solutions to meet diverse security needs."
+      },
+      "approach": {
+        "title": "Our Approach",
+        "description": "We believe security is not one-size-fits-all. That's why we combine state-of-the-art technology with personalized service to offer solutions that are both effective and cost-efficient. From on-site guards to remote monitoring, our services are designed to adopt to your specific requirements.",
+        "subtitle": "At WPS, your safety is our mission. Let us provide you with the protection and confidence you deserve."
+      }
+    }
+  },
+
+  "apply": {
+    "overview": {
+      "title": "Join Us",
+      "description": "Become part of a dedicated team committed to making a difference in the security industry. Explore our current openings and start your journey with WPS today.",
+      "button": "Apply Now"
+    },
+    "form": {
+      "license": {
+        "label": "Driver's license *",
+        "a": "Driver's license A",
+        "b": "Driver's license B",
+        "ab": "Driver's license A and B",
+        "none": "No driver's license"
+      },
+      "diplomas": {
+        "label": "Obtained diplomas",
+        "2": "Securtiy Level 2",
+        "3": "Securtiy Level 3",
+        "4": "Securtiy Level 4",
+        "care": "Care Security Guard",
+        "store": "Store Security Guard",
+        "stadium": "Stadium Security Guard"
+      },
+      "courses": {
+        "label": "Completed courses",
+        "vca": "VCA",
+        "bhv": "First Aid (BHV)",
+        "ehbo": "EHBO",
+        "isps": "ISPS Certifictaion",
+        "opd": "Professional Development (OPD)",
+        "cpo": "Close Protection Officer (CPO)",
+        "hpmi": "Handling People with Mental Issues"
+      },
+      "diplomasFile": {
+        "label": "Diplomas"
+      },
+      "coursesFile": {
+        "label": "Courses"
+      },
+      "idFile": {
+        "label": "Identification (Passport or ID) *"
+      },
+      "licenseFile": {
+        "label": "Driver's license *"
+      },
+      "bankCardFile": {
+        "label": "Bank card *"
+      },
+      "photoFile": {
+        "label": "Passport photo *"
+      },
+      "firstName": {
+        "label": "First name *"
+      },
+      "lastName": {
+        "label": "Last name *"
+      },
+      "email": {
+        "label": "Email *"
+      },
+      "phoneNumber": {
+        "label": "Phone number *"
+      },
+      "dateOfBirth": {
+        "label": "Date of birth *"
+      },
+      "city": {
+        "label": "City *"
+      },
+      "address": {
+        "label": "Address *"
+      },
+      "motivation": {
+        "label": "Why do you want to work for us? *"
+      },
+      "importantFamilyMember": {
+        "label": "Which family member is important to you and why? *"
+      },
+      "improvementPoints": {
+        "label": "What are your points of improvement? *"
+      },
+      "workExperience": {
+        "label": "What work experience do you have? *"
+      },
+      "incidentDescription": {
+        "label": "Describe an incident where you had to take action. *"
+      },
+      "incidentReflection": {
+        "label": "Were you satisfied with your actions? Where do you see room for improvement? *"
+      },
+      "descriptionByOthers": {
+        "label": "How would someone important to you describe you? *"
+      },
+      "strengths": {
+        "label": "What are your strengths? *"
+      },
+      "uniqueContribution": {
+        "label": "What will be your unique contribution to our team? *"
+      },
+      "caseHandling": {
+        "label": "Case: How would you handle a situation where the rules offer no clear solution? You are an employee at a location where people are only allowed entry with a ticket, or a pass, or under the supervision of a manager if notified well in advance. The manager of the media department forgot to notify in advance about their appointment and arriver to pick up a pass, stating the appointment is important. it is unclear who the people are, and because the notification was not made in advance, there are no visitor passes or tickets ready. How would you handle this situation? *"
+      },
+      "applicationRating": {
+        "label": "What would you rate your application process? (1-10) *"
+      },
+      "submit": "Submit",
+      "submitted": "Your application has been successfully submitted",
+      "required": "* required to fill in"
+    }
+  },
+
+  "quote": {
+    "form": {
+      "services": {
+        "label": "Services *",
+        "hospitality": "Hospitality",
+        "healthcare": "Zorgbeveiliging",
+        "event": "Evenement/Horeca Beveiliging",
+        "technical": "Technical Security",
+        "management": "Management Services",
+        "vip": "VIP en Speciale Gelegenheden",
+        "object": "Objectbeveiliging",
+        "location": "Locatiebeheer"
+      },
+      "firstName": {
+        "label": "First name *"
+      },
+      "lastName": {
+        "label": "Last name *"
+      },
+      "email": {
+        "label": "Email *"
+      },
+      "phoneNumber": {
+        "label": "Phone number *"
+      },
+      "requestType": {
+        "label": "Type of request *"
+      },
+      "date": {
+        "label": "Date *"
+      },
+      "audienceType": {
+        "label": "Type of audience *"
+      },
+      "numPersonnel": {
+        "label": "Number of security personnel *"
+      },
+      "numVisitors": {
+        "label": "Expected number of visitors *"
+      },
+      "startTime": {
+        "label": "Start time *"
+      },
+      "endTime": {
+        "label": "End time *"
+      },
+      "location": {
+        "label": "Location *"
+      },
+      "description": {
+        "label": "Task description (max. 1000 characters) *"
+      },
+      "contactPreference": {
+        "label": "Contact preference *",
+        "call": "Call",
+        "email": "Email",
+        "whatsApp": "WhatsApp"
+      },
+      "submit": "Submit",
+      "submitted": "Your request has been successfully submitted",
+      "required": "* required to fill in"
+    }
+  },
+
+  "termsAndConditions": {
+    "introduction": {
+      "title": "Introduction",
+      "description": "Welcome to We Protect Security. These Terms and Conditions outline the rules and regulations for the use of our website, including forms for requesting a quote and applying for jobs. By accessing this website, you accept these terms in full."
+    },
+    "formsAndData": {
+      "title": "Forms and Data Collection",
+      "requestAQuoteForm": {
+        "subtitle": "Request a Quote Form",
+        "description": "By submitting the Request a Quote form, you agree that the following data will be collected and stored in our database:",
+        "listOne": "Selected services (up to two choices)",
+        "listTwo": "Name (first and last)",
+        "listThree": "Email address",
+        "listFour": "Contact preference (phone, WhatsApp, or email)",
+        "listFive": "Details about the request (e.g., type of request, date, audience type, number of security personnel required, start and end times, location, estimated attendees, and description)"
+      },
+      "jobApplicationForm": {
+        "subtitle": "Job Application Form",
+        "description": "By submitting the Job Application form, you agree that the following data will be collected and stored in our database:",
+        "listOne": "Personal details (name, date of birth, address, place of residence)",
+        "listTwo": "Certifications, licenses, and courses completed",
+        "listThree": "Attachments, including diplomas, certifications, identification documents, driver's licenses, and a clear passport photo or selfie",
+        "listFour": "Responses to open-ended questions (e.g., motivations, strengths, and situational handling)",
+        "listFive": "Feedback on the application process (numerical rating)"
+      }
+    },
+    "personalData": {
+      "title": "Use of Personal Data",
+      "descriptionTop": "Your personal data will be stored securely in our database and used for:",
+      "listOne": "Processing and responding to quote requests",
+      "listTwo": "Evaluating and responding to job applications",
+      "listThree": "Internal analysis to improve our services",
+      "descriptionBottom": "We do not share your data with third parties unless legally required or explicitly authorized by you."
+    },
+    "websiteUsage": {
+      "title": "Website Usage",
+      "intellectualProperty": {
+        "subtitle": "Intellectual Property",
+        "description": "All content on this website, including text, images, and logos, is the property of We Protect Security. Unauthorized use, reproduction, or distribution of our content is strictly prohibited."
+      },
+      "userResponsibility": {
+        "subtitle": "User Responsibility",
+        "description": "By using this website, you agree to:",
+        "listOne": "Use the forms only for their intended purposes",
+        "listTwo": "Avoid providing false or misleading information"
+      }
+    },
+    "liability": {
+      "title": "Liability",
+      "description": "We Protect Security strives to ensure the accuracy of all content on this website but does not guarantee its completeness or correctness. We are not liable for any direct or indirect damages resulting from:",
+      "listOne": "Errors or omissions in the website content",
+      "listTwo": "Unauthorized access to or misuse of your submitted data",
+      "listThree": "Downtime or technical issues affecting website access"
+    },
+    "thirdPartyLinks": {
+      "title": "Third-Party Links",
+      "description": "This website may contain links to external websites. We Protect Security is not responsible for the content or policies of external websites."
+    },
+    "ageRestrictions": {
+      "title": "Age Restrictions",
+      "description": "By using this website and submitting forms, you confirm that you are at least 18 years old."
+    },
+    "modificationOfTerms": {
+      "title": "Modification of Terms",
+      "description": "We Protect Security reserves the right to update these Terms and Conditions at any time. Changes will be effective immediately upon posting. It is your responsibility to review these terms regularly."
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "descriptionOne": "For questions regarding these Terms and Conditions or your data, contact us at:",
+      "descriptionTwo": "Email: info@weprotectsecurity.eu",
+      "descriptionThree": "Phone: +31 648446600"
+    }
+  },
+
+  "privacyPolicy": {
+    "introduction": {
+      "title": "Introduction",
+      "description": "We Protect Security (WPS) is committed to safeguarding your privacy. This Privacy Policy outlines how we collect, use, and protect your personal information. By using our website, you consent to the practices described in this policy."
+    },
+    "dataCollection": {
+      "title": "Data Collection",
+      "description": "We collect the following data when you interact with our website:",
+      "listOne": "Personal details (name, email address, phone number, etc.) provided in forms",
+      "listTwo": "Data related to your requests for quotes or job applications",
+      "listThree": "Website usage information (IP address, browser type, etc.) for analytics"
+    },
+    "useOfData": {
+      "title": "Use of Data",
+      "description": "We use your data for the following purposes:",
+      "listOne": "Processing and responding to your requests for quotes",
+      "listTwo": "Evaluating and processing job applications",
+      "listThree": "Improving our services and website functionality",
+      "listFour": "Complying with legal obligations and regulations"
+    },
+    "dataProtection": {
+      "title": "Data Protection",
+      "description": "We Protect Security implements industry-standard security measures to protect your data. However, no system is completely secure, and we cannot guarantee absolute protection."
+    },
+    "thirdPartySharing": {
+      "title": "Third-Party Sharing",
+      "description": "We do not share your personal data with third parties unless:",
+      "listOne": "It is required to fulfill your request (e.g. subcontractors)",
+      "listTwo": "We are legally obligated to disclose information",
+      "listThree": "You provide explicit consent for data sharing"
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "Our website uses cookies to enhance your experience. By using our website, you agree to our use of cookies as described in our Cookie Policy."
+    },
+    "yourRights": {
+      "title": "Your Rights",
+      "description": "You have the following rights regarding your personal data:",
+      "listOne": "Access and review your data",
+      "listTwo": "Request corrections or updates",
+      "listThree": "Request deletion of your data",
+      "listFour": "Withdraw consent for data processing",
+      "listFive": "File a complaint with a data protection authority"
+    },
+    "policyUpdates": {
+      "title": "Policy Updates",
+      "description": "This Privacy Policy may be updated periodically. We encourage you to review it regularly to stay informed about how we protect your data."
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "descriptionOne": "If you have any questions or concerns about this Privacy Policy, please contact us at:",
+      "descriptionTwo": "Email: info@weprotectsecurity.eu",
+      "descriptionThree": "Phone: +31 648446600"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Stay updated with the latest security tips, industry news, and company updates from We Protect Security.",
+    "blogPostImage": "Blog post image",
+    "blogImage": "Blog Image",
+    "noPosts": "No blog posts found in this category.",
+    "moreArticles": "More Articles",
+    "discoverMore": "Discover more insights and tips",
+    "seeAllBlogs": "See All Blogs",
+    "articleNotFound": "Article Not Found",
+    "articleNotFoundDescription": "The article you're looking for doesn't exist."
+  },
+  "common": {
+    "organizationName": "We Protect Security",
+    "minRead": "min read",
+    "readMore": "Read More",
+    "publishedOn": "Published on",
+    "yearsExperience": "Years Experience",
+    "happyClients": "Happy Clients",
+    "projects": "Projects"
+  },
+  "errors": {
+    "defaultError": "An error occurred"
+  }
+}

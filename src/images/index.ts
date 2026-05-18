@@ -1,0 +1,13 @@
+export { default as aboutOverviewBg } from "./about-overview-bg.webp";
+export { default as aboutOverviewBgDe } from "./about-overview-bg-de.webp";
+export { default as applyOverviewImage } from "./apply-overview-image.webp";
+export { default as applyOverviewImageDe } from "./apply-overview-image-de.webp";
+export { default as eventImage } from "./event-image.webp";
+export { default as healthcareImage } from "./healthcare-image.webp";
+export { default as heroBg } from "./hero-bg.webp";
+export { default as heroBgDe } from "./hero-bg-de.webp";
+export { default as logo } from "./logo.svg";
+export { default as managementImage } from "./management-image.webp";
+export { default as placeholderImage } from "./placeholder-image.webp";
+export { default as subpageHeaderBg } from "./subpage-header-bg.webp";
+export { default as subpageHeaderBgDe } from "./subpage-header-bg-de.webp";

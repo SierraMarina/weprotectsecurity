@@ -1,0 +1,430 @@
+{
+  "routes": {
+    "home": {
+      "text": "Home",
+      "href": "/",
+      "en": "/en"
+    },
+    "services": {
+      "text": "Diensten",
+      "href": "/diensten",
+      "en": "/en/services"
+    },
+    "about": {
+      "text": "Over",
+      "href": "/over-ons",
+      "en": "/en/about"
+    },
+    "quote": {
+      "text": "Offerte",
+      "href": "/offerte-aanvragen",
+      "en": "/en/request-a-quote"
+    },
+    "apply": {
+      "text": "Solliciteer",
+      "href": "/solliciteren",
+      "en": "/en/apply"
+    },
+    "contact": {
+      "text": "Contact",
+      "href": "#contact"
+    },
+    "privacyPolicy": {
+      "text": "Privacybeleid",
+      "href": "/privacybeleid",
+      "en": "/en/privacy-policy"
+    },
+    "termsAndConditions": {
+      "text": "Algemene Voorwaarden",
+      "href": "/algemene-voorwaarden",
+      "en": "/en/terms-and-conditions"
+    },
+    "blog": {
+      "text": "Blog",
+      "href": "/blog",
+      "en": "/en/blog"
+    }
+  },
+
+  "hero": {
+    "title": "Beveiliging Afgestemd op Uw Behoefte",
+    "description": "Met respect, transparantie, professionaliteit en flair zorgen wij voor een passende uitvoering van de gevraagde diensten.",
+    "leftButton": "Bekijk Onze Diensten",
+    "rightButton": "Offerte Aanvragen"
+  },
+
+  "usps": {
+    "security": {
+      "title": "Beveiliging Afgestemd op Uw Behoefte",
+      "description": "WPS biedt een volledig aanbod aan beveiligingsdiensten, van bewakers tot hightech toezicht, en garandeert bescherming die aansluit op uw specifieke behoeften."
+    },
+    "trust": {
+      "title": "Vertrouwelijkheid Bewezen door Klanten",
+      "description": "Met een sterk portfolio aan geslaagde projecten en toewijding aan professionaliteit heeft WPS het vertrouwen gewonnen van bedrijven, evenementen en gemeenschappen in de hele regio."
+    },
+    "support": {
+      "title": "Support Waar U op Kunt Rekenen",
+      "description": "Ons toegewijde team is 24/7 beschikbaar en levert betrouwbare beveiligingsoplossingen, gesteund door ervaring, waakzaamheid en geavanceerde technologie."
+    }
+  },
+
+  "services": {
+    "overview": {
+      "title": "Onze Diensten",
+      "subtitle": "Wat wij doen",
+      "description": "Van residentiële veiligheid tot commerciële bescherming. WPS biedt op maat gemaakte beveiligingsdiensten die uw gemoedsrust garanderen.",
+      "button": "Lees Meer"
+    }
+  },
+
+  "about": {
+    "overview": {
+      "title": "Vertrouwelijke Beveiliging",
+      "subtitle": "Over Ons",
+      "description": "Met jarenlange ervaring in de branche heeft WPS een reputatie opgebouwd van uitmuntendheid, professionaliteit en betrouwbaarheid. Ons team is toegewijd aan het beschermen van wat voor u het belangrijkst is.",
+      "button": "Lees Meer"
+    },
+    "page": {
+      "headerSubtitle": "Ontdek WPS",
+      "security": {
+        "subtitle": "WPS",
+        "title": "Beveiliging Afgestemd op Uw Behoefte",
+        "description": "Bij WPS zetten we ons in voor het beschermen van wat voor u het belangrijkst is: uw mensen, eigendommen en bezittingen. Met meer dan 10 jaar ervaring in de beveiligingsbranche zijn we uitgegroeid tot een vertrouwde partner voor zowel bedrijven als particulieren, en bieden we op maat gemaakte oplossingen voor uiteenlopende beveiligingsbehoeften."
+      },
+      "approach": {
+        "title": "Onze Aanpak",
+        "description": "Wij geloven dat beveiliging geen one-size-fits-all oplossing is. Daarom combineren we geavanceerde technologie met persoonlijke service om oplossingen te bieden die zowel effectief als kostenefficiënt zijn. Van bewakingspersoneel op locatie tot remote monitoring - onze diensten worden afgestemd op jouw specifieke behoeften.",
+        "subtitle": "Bij WPS is jouw veiligheid onze missie. Laat ons je voorzien van de bescherming en het vertrouwen dat je verdient."
+      }
+    }
+  },
+
+  "apply": {
+    "overview": {
+      "title": "Werken Bij",
+      "description": "Word onderdeel van een toegewijd team dat zich inzet om een verschil te maken in de beveiligingsbranche. Ontdek onze huidige vacatures en begin vandaag jouw reis met WPS.",
+      "button": "Solliciteer Nu"
+    },
+    "form": {
+      "license": {
+        "label": "Rijbewijs *",
+        "a": "Rijbewijs A",
+        "b": "Rijbewijs B",
+        "ab": "Rijbewijs A en B",
+        "none": "Geen rijbewijs"
+      },
+      "diplomas": {
+        "label": "Behaalde diploma's",
+        "2": "Beveiliging Niveau 2",
+        "3": "Beveiliging Niveau 3",
+        "4": "Beveiliging Niveau 4",
+        "care": "Zorg Beveiliger",
+        "store": "Winkel Beveiliger",
+        "stadium": "Stadion Beveiliger"
+      },
+      "courses": {
+        "label": "Behaalde cursussen",
+        "vca": "VCA",
+        "bhv": "Eerste Hulp (BHV)",
+        "ehbo": "EHBO",
+        "isps": "ISPS Certificering",
+        "opd": "Professionele Ontwikkeling (OPD)",
+        "cpo": "Close Protection Officer (CPO)",
+        "hpmi": "Omgaan met Personen met Mentale Problemen"
+      },
+      "diplomasFile": {
+        "label": "Diploma's"
+      },
+      "coursesFile": {
+        "label": "Cursussen"
+      },
+      "idFile": {
+        "label": "Identificatie (Paspoort of ID) *"
+      },
+      "licenseFile": {
+        "label": "Rijbewijs *"
+      },
+      "bankCardFile": {
+        "label": "Bankpas *"
+      },
+      "photoFile": {
+        "label": "Pasfoto *"
+      },
+      "firstName": {
+        "label": "Voornaam *"
+      },
+      "lastName": {
+        "label": "Achternaam *"
+      },
+      "email": {
+        "label": "E-mailadres *"
+      },
+      "phoneNumber": {
+        "label": "Telefoonnummer *"
+      },
+      "dateOfBirth": {
+        "label": "Geboortedatum *"
+      },
+      "city": {
+        "label": "Woonplaats *"
+      },
+      "address": {
+        "label": "Adres *"
+      },
+      "motivation": {
+        "label": "Waarom wil je voor ons werken? *"
+      },
+      "importantFamilyMember": {
+        "label": "Welk familielid is belangrijk voor jou en waarom? *"
+      },
+      "improvementPoints": {
+        "label": "Wat zijn je verbeterpunten? *"
+      },
+      "workExperience": {
+        "label": "Wat voor werkervaring heb je? *"
+      },
+      "incidentDescription": {
+        "label": "Omschrijf een incident waar je zelf handelingen hebt moeten uitvoeren. *"
+      },
+      "incidentReflection": {
+        "label": "Ben je tevreden met je handelingen? Waar zie je verbetering? *"
+      },
+      "descriptionByOthers": {
+        "label": "Hoe zou een persoon die veel voor je betekent jou omschrijven? *"
+      },
+      "strengths": {
+        "label": "Wat zijn je sterke punten? *"
+      },
+      "uniqueContribution": {
+        "label": "Wat wordt jouw unieke bijdrage aan ons team? *"
+      },
+      "caseHandling": {
+        "label": "Casus: Hoe handel jij als een situatie zich voordoet waarin de regels geen uitweg bieden en je met gezond verstand moet handelen? Je bent een medewerker bij een locatie waar mensen alleen met een ticket of pasje of onder begeleiding van een leidinggevende naar binnen mogen, mits dit ruim van tevoren is aangegeven. De manager van de media-afdeling is vergeten zijn afspraak ruim van tevoren aan te melden en komt bij jou langs om deze op te halen, met de mededeling dat het een belangrijke afspraak betreft. Het is onduidelijk wie de mensen zijn en omdat de afspraak niet ruim van tevoren is gemeld, liggen er geen bezoekerspassen of toegangstickets klaar. Hoe ga je hiermee om? *"
+      },
+      "applicationRating": {
+        "label": "Hoe zou je het sollicitatieproces beoordelen? (1-10) *"
+      },
+      "submit": "Verzenden",
+      "submitted": "Uw sollicitatie is succesvol verzonden",
+      "required": "* verplicht in te vullen"
+    }
+  },
+
+  "quote": {
+    "form": {
+      "services": {
+        "label": "Diensten *",
+        "hospitality": "Hospitality",
+        "healthcare": "Zorgbeveiliging",
+        "event": "Evenement/Horeca Beveiliging",
+        "technical": "Technical Security",
+        "management": "Management Services",
+        "vip": "VIP en Speciale Gelegenheden",
+        "object": "Objectbeveiliging",
+        "location": "Locatiebeheer"
+      },
+      "firstName": {
+        "label": "Voornaam *"
+      },
+      "lastName": {
+        "label": "Achternaam *"
+      },
+      "email": {
+        "label": "E-mailadres *"
+      },
+      "phoneNumber": {
+        "label": "Telefoonnummer *"
+      },
+      "requestType": {
+        "label": "Aard van de aanvraag *"
+      },
+      "date": {
+        "label": "Datum *"
+      },
+      "audienceType": {
+        "label": "Soort publiek *"
+      },
+      "numPersonnel": {
+        "label": "Aantal beveiligers *"
+      },
+      "numVisitors": {
+        "label": "Verwachte aantal bezoekers *"
+      },
+      "startTime": {
+        "label": "Starttijd *"
+      },
+      "endTime": {
+        "label": "Eindtijd *"
+      },
+      "location": {
+        "label": "Locatie *"
+      },
+      "description": {
+        "label": "Omschrijving opdracht (max. 1000 tekens) *"
+      },
+      "contactPreference": {
+        "label": "Contactvoorkeur *",
+        "call": "Bellen",
+        "email": "E-mail",
+        "whatsApp": "WhatsApp"
+      },
+      "submit": "Verzenden",
+      "submitted": "Uw aanvraag is succesvol verzonden",
+      "required": "* verplicht in te vullen"
+    }
+  },
+
+  "termsAndConditions": {
+    "introduction": {
+      "title": "Inleiding",
+      "description": "Welkom bij We Protect Security. Deze Algemene Voorwaarden bevatten de regels en richtlijnen voor het gebruik van onze website, inclusief formulieren voor het aanvragen van een offerte en het solliciteren naar banen. Door deze website te gebruiken, accepteert u deze voorwaarden volledig."
+    },
+    "formsAndData": {
+      "title": "Formulieren en Gegevensverzameling",
+      "requestAQuoteForm": {
+        "subtitle": "Offerte Aanvragen Formulier",
+        "description": "Door het formulier Offerte Aanvragen in te vullen, gaat u ermee akkoord dat de volgende gegevens worden verzameld en opgeslagen in onze database:",
+        "listOne": "Geselecteerde diensten (maximaal twee keuzes)",
+        "listTwo": "Naam (voor-en achternaam)",
+        "listThree": "E-mailadres",
+        "listFour": "Contactvoorkeur (telefoon, WhatsApp of e-mail)",
+        "listFive": "Details over de aanvraag (bijv. type aanvraag, datum, publiekstype, aantal benodigde beveiligers, begin- en eindtijd, locatie, geschat aantal bezoekers en beschrijving)"
+      },
+      "jobApplicationForm": {
+        "subtitle": "Sollicitatieformulier",
+        "description": "Door het sollicitatieformulier in te vullen, gaat u ermee akkoord dat de volgende gegevens worden verzameld en opgeslagen in onze database:",
+        "listOne": "Persoonlijke gegevens (naam, geboortedatum, adres, woonplaats)",
+        "listTwo": "Certificeringen, licenties en voltooide cursussen",
+        "listThree": "Bijlagen, waaronder diploma's, certificeringen, identiteitsdocumenten, rijbewijzen en een duidelijke pasfoto of selfie",
+        "listFour": "Antwoorden op open vragen (bijv. motivatie, sterke punten en situational handling)",
+        "listFive": "Feedback op het sollicitatieproces (cijfermatig oordeel)"
+      }
+    },
+    "personalData": {
+      "title": "Gebruik van Persoonlijke Gegevens",
+      "descriptionTop": "Uw persoonlijke gegevens worden veilig opgeslagen in onze database en gebruikt voor:",
+      "listOne": "Verwerken en beantwoorden van offerteaanvragen",
+      "listTwo": "Evalueren en benatwoorden van sollicitaties",
+      "listThree": "Interne analyse om onze diensten te verbeteren",
+      "descriptionBottom": "Wij delen uw gegevens niet met derden, tenzij wettelijk verplicht of expliciet door u toegestaan."
+    },
+    "websiteUsage": {
+      "title": "Websitegebruik",
+      "intellectualProperty": {
+        "subtitle": "Intellectueel Eigendom",
+        "description": "Alle inhoud op deze website, inclusief teksten, afbeeldingen en logo's, is het eigendom van We Protect Security. Ongeoorloofd gebruik, reproductie of distributie van onze inhoud is strikt verboden."
+      },
+      "userResponsibility": {
+        "subtitle": "Verantwoordelijkheden van Gebruikers",
+        "description": "Door deze website te gebruiken, gaat u ermee akkoord:",
+        "listOne": "De formulieren alleen te gebruiken voor de bedoelde doeleinden",
+        "listTwo": "Het verstrekken van valse of misleidende informatie te vermijden"
+      }
+    },
+    "liability": {
+      "title": "Aansprakelijkheid",
+      "description": "We Protect Security streeft ernaar de juistheid van alle inhoud op deze website te garanderen, maar geeft geen garanties over de volledigheid of nauwkeurigheid ervan. Wij zijn niet aansprakelijk voor directe of indirecte schade als gevolg van:",
+      "listOne": "Fouten of weglatingen in de inhoud van de website",
+      "listTwo": "Ongeautoriseerde toegang tot of misbruik van uw ingediende gegevens",
+      "listThree": "Uitvaltijd of technische problemen die de toegang tot de website beïnvloeden"
+    },
+    "thirdPartyLinks": {
+      "title": "Links naar Derden",
+      "description": "Deze website kan links bevatten naar externe websites. We Protect Security is niet verantwoordelijk voor de inhoud of het beleid van externe websites."
+    },
+    "ageRestrictions": {
+      "title": "Leeftijdsbeperkingen",
+      "description": "Door gebruik te maken van deze website en formulieren in te vullen, bevestigt u dat u minstens 18 jaar oud bent."
+    },
+    "modificationOfTerms": {
+      "title": "Wijzigingen van Voorwaarden",
+      "description": "We Protect Security behoudt zich het recht voor om deze Algemene Voorwaarden op elk moment bij te werken. Wijzigingen zijn direct van kracht na publicatie. Het is uw verantwoordelijkheid om deze voorwaarden regelmatig te controleren."
+    },
+    "contactUs": {
+      "title": "Contacteer Ons",
+      "descriptionOne": "Voor vragen over deze Algemene Voorwaarden of uw gegevens kunt u contact met ons opnemen via:",
+      "descriptionTwo": "E-mail: info@weprotectsecurity.eu",
+      "descriptionThree": "Telefoon: +31 648446600"
+    }
+  },
+
+  "privacyPolicy": {
+    "introduction": {
+      "title": "Inleiding",
+      "description": "We Protect Security (WPS) zet zich in voor het beschermen van uw privacy. Dit Privacybeleid beschrijft hoe wij uw persoonlijke informatie verzamelen, gebruiken en beschermen. Door gebruik te maken van onze website stemt u in met de in dit beleid beschreven praktijken."
+    },
+    "dataCollection": {
+      "title": "Gegevensverzameling",
+      "description": "Wij verzamelen de volgende gegevens wanneer u interactie heeft met onze website:",
+      "listOne": "Persoonlijke gegevens (naam, e-mailadres, telefoonnummer, etc.) verstrekt via formulieren",
+      "listTwo": "Gegevens met betrekking tot uw aanvragen voor offertes of sollicitaties",
+      "listThree": "Websitegebruikinformatie (IP-adres, browsertype, etc.) voor analyse"
+    },
+    "useOfData": {
+      "title": "Gebruik van Gegevens",
+      "description": "Wij gebruiken uw gegevens voor de volgende doeleinden:",
+      "listOne": "Het verwerken en beantwoorden van uw offerteaanvragen",
+      "listTwo": "Het evalueren en verwerken van sollicitaties",
+      "listThree": "Het verbeteren van onze diensten en websitefunctionaliteit",
+      "listFour": "Het voldoen aan wettelijke verplichtingen en regelgeving"
+    },
+    "dataProtection": {
+      "title": "Gegevensbescherming",
+      "description": "We Protect Security implementeert beveiligingsmaatregelen volgens de industrienormen om uw gegevens te beschermen. Geen enkel systeem is echter volledig veilig, en wij kunnen geen absolute bescherming garanderen."
+    },
+    "thirdPartySharing": {
+      "title": "Delen met Derden",
+      "description": "Wij delen uw persoonlijke gegevens niet met derden, tenzij:",
+      "listOne": "Het nodig is om aan uw verzoek te voldoen (bijv. onderaannemers)",
+      "listTwo": "Wij wettelijk verplicht zijn om informatie te verstrekken",
+      "listThree": "Uw uitdrukkelijke toestemming geeft voor gegevensdeling"
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "Onze website maakt gebruik van cookies om uw ervaring te verbeteren. Door onze website te gebruiken, stemt u in met ons gebruik van cookies zoals beschreven in ons Cookiebeleid."
+    },
+    "yourRights": {
+      "title": "Uw Rechten",
+      "description": "U heeft de volgende rechten met betrekking tot uw persoonlijke gegevens:",
+      "listOne": "Toegang krijgen tot en uw gegevens bekijken",
+      "listTwo": "Correcties of updates aanvragen",
+      "listThree": "Verwijdering van uw gegevens aanvragen",
+      "listFour": "Toestemming voor gegevensverwerking intrekken",
+      "listFive": "Een klacht indienen bij een gegevensbeschermingsautoriteit"
+    },
+    "policyUpdates": {
+      "title": "Beleid Updates",
+      "description": "Dit Privacybeleid kan periodiek worden bijgewerkt. Wij raden u aan het regelmatig te bekijken om op de hoogte te blijven van hoe wij uw gegevens beschermen."
+    },
+    "contactUs": {
+      "title": "Contacteer Ons",
+      "descriptionOne": "Als u vragen of opmerkingen heeft over dit Privacybeleid, neem dan contact met ons op via:",
+      "descriptionTwo": "E-mail: info@weprotectsecurity.eu",
+      "descriptionThree": "Telefoon: +31 648446600"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Blijf op de hoogte van de nieuwste beveiligingstips, branchenieuws en bedrijfsupdates van We Protect Security.",
+    "blogPostImage": "Blog post afbeelding",
+    "blogImage": "Blog Afbeelding",
+    "noPosts": "Geen blogposts gevonden in deze categorie.",
+    "moreArticles": "Meer Artikelen",
+    "discoverMore": "Ontdek meer inzichten en tips",
+    "seeAllBlogs": "Bekijk Alle Blogs",
+    "articleNotFound": "Artikel Niet Gevonden",
+    "articleNotFoundDescription": "Het artikel dat u zoekt bestaat niet."
+  },
+  "common": {
+    "organizationName": "We Protect Security",
+    "minRead": "min lezen",
+    "readMore": "Lees Meer",
+    "publishedOn": "Gepubliceerd op",
+    "yearsExperience": "Jaar Ervaring",
+    "happyClients": "Tevreden Klanten",
+    "projects": "Projecten"
+  },
+  "errors": {
+    "defaultError": "Er is een fout opgetreden"
+  }
+}
